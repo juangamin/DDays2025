@@ -22,7 +22,7 @@
 // Conference
 window.conference = {
     config: {
-        baseurl: ''
+        baseurl: (document.currentScript && document.currentScript.src ? new URL('../..', document.currentScript.src).pathname.replace(/\/$/, '') : '')
     },
 
     ready: false,
