@@ -5,20 +5,20 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Weak-form inference for stochastic dynamics - Dynamics Days 2027</title>
+  <title>Weak-Form Inference for Stochastic Dynamics - Dynamics Days 2027</title>
   <meta name="description" content="Talk by Vanja Dukic - Dynamics Days 2027" />
 
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Weak-form inference for stochastic dynamics" />
+  <meta name="twitter:title" content="Weak-Form Inference for Stochastic Dynamics" />
   <meta name="twitter:description" content="Talk by Vanja Dukic - Dynamics Days 2027" />
 
   <meta property="og:site_name" content="Dynamics Days 2027" />
   <meta property="og:url" content="https://www.ddays.org/2027/talks/Invited_Speaker_Wednesday_1/" />
-  <meta property="og:title" content="Weak-form inference for stochastic dynamics" />
+  <meta property="og:title" content="Weak-Form Inference for Stochastic Dynamics" />
   <meta property="og:description" content="Talk by Vanja Dukic - Dynamics Days 2027" />
   <meta property="og:type" content="website" />
 
-  <link rel="stylesheet" href="../../assets/css/main.css?t=1798748713" />
+  <link rel="stylesheet" href="../../assets/css/main.css?t=1798754439" />
 
   <link rel="preload" as="font" href="../../assets/webfonts/fa-regular-400.woff2" type="font/woff2" crossorigin="anonymous" />
   <link rel="preload" as="font" href="../../assets/webfonts/fa-solid-900.woff2" type="font/woff2" crossorigin="anonymous" />
@@ -105,7 +105,7 @@
     </div>
   
 
-  <h1 class="font-weight-light text-break">Weak-form inference for stochastic dynamics</h1>
+  <h1 class="font-weight-light text-break">Weak-Form Inference for Stochastic Dynamics</h1>
 
   <p class="mb-3 font-weight-light">
     <a class="text-reset" href="../../speakers/vanja-dukic/">Vanja Dukic</a>
@@ -178,7 +178,7 @@
     
   </div>
 
-  <p>Weak-form methods have transformed inference for deterministic dynamical systems by integrating the governing equations against smooth, compactly supported test functions, trading noise-amplifying differentiation for noise-attenuating integration. However, for stochastic differential equations (SDEs), a consistent single-trajectory weak form in the time domain has remained out of reach, because the regressors and the errors are functionals of the same Brownian path. This endogeneity leaves weak-form least squares biased and inconsistent. We resolve this issue with instrumental variables, constructed from weak-form integrals over nearby disjoint time windows, and prove the restored consistency and asymptotic normality. The resulting generalized-method-of-moments estimator, WAIVE-SDE (Weak-form Asymptotically-unbiased Instrumental-Variable Estimation for SDEs), requires only a linear solve, with no likelihood evaluations, filtering, or simulation. It is an order of magnitude faster than exact-likelihood methods (where those exist), and applies unchanged where no likelihood is available. The moment conditions supply standard errors and calibrated confidence intervals, and measurement noise is separated from the intrinsic randomness of the dynamics. We demonstrate that WAIVE-SDE can recover nonlinear drift and diffusion with negligible empirical bias and near-nominal interval coverage using nine simulated systems, including chaotic, hypoelliptic, and high-dimensional systems (up to 120 dimensions). We also present a real-data illustration on the 167-year sea-surface-temperature record behind the Atlantic Multidecadal Oscillation index. Based on joint work with Hamza Ruzayqat and David M. Bortz, Department of Applied Mathematics, University of Colorado Boulder.</p>
+  <p>Weak-form methods have transformed inference for deterministic dynamical systems. They operate by integrating the governing equations against smooth, compactly supported test functions, thus transferring derivatives onto test functions, and estimating parameters via linear regression. This talk follows that idea into stochastic dynamics, where inference that classically requires hours or days of MCMC runs is replaced by a linear regression performed in milliseconds. However, for stochastic differential equations (SDEs), a consistent single-trajectory weak form in the time domain has thus far been out of reach, because the regressors and the errors are functionals of the same Brownian path. This so-called “endogeneity” causes weak-form least squares to be biased and inconsistent. However, we show that endogeneity can be fixed with instrumental variables, constructed from weak-form integrals over nearby disjoint time windows, restoring consistency and asymptotic normality. We illustrate the method on the 167-year Atlantic Multidecadal Oscillation record. Based on joint work with Hamza Ruzayqat and David M. Bortz, Department of Applied Mathematics, University of Colorado Boulder.</p>
 
 
   
@@ -219,7 +219,7 @@
   </div>
 </div>
 <!-- Append build time to avoid caching of live program embedded in JavaScript file -->
-  <script src="../../assets/js/main.js?t=1798748713"></script>
+  <script src="../../assets/js/main.js?t=1798754439"></script>
 
 </body>
 </html>
